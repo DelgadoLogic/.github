@@ -8,16 +8,16 @@ body:
     attributes:
       label: Product
       options:
+        - OmniHub
         - LogicFlow
         - Aeon Browser
-        - OmniHub
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Version
-      placeholder: e.g. v1.0.0 / v0.22.0
+      placeholder: e.g. v1.0.0 / v0.23.0
     validations:
       required: true
   - type: input

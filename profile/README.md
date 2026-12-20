@@ -1,37 +1,53 @@
 # DelgadoLogic
 
-**Delgado Creative Enterprises LLC d/b/a DelgadoLogic** — Privacy-first Windows software, sovereign browsing, and local AI infrastructure.
+**Delgado Creative Enterprises LLC d/b/a DelgadoLogic** — Generous-first Windows 10/11 software, privacy-hardened AI browsing, and local MCP infrastructure engineered in Washington, D.C.
+
+[![Website](https://img.shields.io/badge/Website-delgadologic.tech-00c8ff?style=flat-square)](https://delgadologic.tech)
+[![Developer Docs](https://img.shields.io/badge/Docs-docs.delgadologic.tech-a855f7?style=flat-square)](https://docs.delgadologic.tech)
+[![Aeon Browser](https://img.shields.io/badge/Aeon_Browser-browseaeon.com-7c3aed?style=flat-square)](https://browseaeon.com)
+[![Public Suite & Checksums](https://img.shields.io/badge/Releases_%26_Checksums-DelgadoLogic%2Fdelgadologic--suite-00e676?style=flat-square)](https://github.com/DelgadoLogic/delgadologic-suite)
 
 ---
 
-## Products
+## Flagship Product Ecosystem (`Windows 10 1607+ & Windows 11 x64`)
 
-| Product | Current Release | Target Platform | Description |
+| Product | Current Release | Edition & Pricing | Architecture & Highlights |
 | :--- | :--- | :--- | :--- |
-| [**LogicFlow**](https://github.com/DelgadoLogic/logicflow-core) | `v1.0.0` | Windows 10 (1607+) / Windows 11 (`win-x64`) | .NET 8 system optimization, HyperStore deduplication & `.lfc` archiving (`FastCDC` + `BLAKE3` + `Zstd`), Sentinel 16-rule Defender ASR hardening, Lazarus MFT/sector recovery, Registry Surgeon, and `lf.exe` CLI (10 groups, 58 subcommands). |
-| [**Aeon Browser**](https://github.com/DelgadoLogic/aeon-engine) | `v0.22.0` *(Developer Preview)* | Windows 10 / 11 (`win-x64`) | Sovereign Win32/DWM Obsidian browser with Rust QUIC/DoH router, Camoufox anti-fingerprinting, AeonHive P2P mesh, and local Gemma 4 AI (`window.ai` / WebMCP). |
-| [**OmniHub**](https://github.com/DelgadoLogic/omnihub) | `v1.0.0` | Windows 10 / 11 (`win-x64`) | Unified .NET 8 desktop companion: Ed25519 + SHA-256 app updater, Zstd `.lfc` cloud folder snapshots, Named Pipe cross-app IPC handoff, and hard-linked GGUF AI model vault. |
+| [**OmniHub**](https://delgadologic.tech/omnihub) | `v1.0.0` | **`$0.00` Forever** | Unified **.NET 10.0 LTS** WPF command center: `Alt+Space` universal file/app/CLI/tab/`@ai` launcher, shared GGUF AI model vault (`CreateHardLinkW` NTFS deduplication), 1-click **55-tool Unified Local MCP Hub** (`odr.exe` & `server.json`), HyperStore `.lfc` snapshots, and Ed25519 + SHA-256 updates (`winget install DelgadoLogic.OmniHub`). |
+| [**LogicFlow**](https://delgadologic.tech/logicflow) | `v1.0.0` | **Free (`$0` Personal)** · Community (`$0` Opt-In) · Pro Launching in 2027 (`$19.99` / `$14.99` Promo) | Self-contained **.NET 10.0 LTS** system suite & `lf.exe` CLI (10 groups, 58 subcommands): Free unlocks all 8 interactive personal modules (Junk Cleaner, Guardian `/boost`, Sentinel 16-rule Defender & Recall/Click-to-Do Hardener, Registry Surgeon + `.reg` rollback, WOF Game Vault, HyperStore `FastCDC` + `BLAKE3` + `Zstd` `.lfc`, and unlimited local Gemma 4 E2B AI). Pro adds commercial rights, 24/7 `LogicFlowAgent`, and Lazarus raw sector/MFT carving (`winget install DelgadoLogic.LogicFlow`). |
+| [**Aeon Browser**](https://browseaeon.com) | `v0.23.0` *(Developer Preview)* | **Free (`$0` Forever, Unlimited Local AI)** · Pro Launching in 2027 (`$2.99/mo` or `$24.99/yr`) | Native **Win32/DWM C++ & Rust** Obsidian browser: **128,000+** C++ NativeAdBlock & non-blocking CNAME rules, Rust AeonCE v2.0 Smart SOCKS5 (ByeDPI TLS SNI splitter, embedded Arti Tor + `.onion` v3, bundled `snowflake-client` WebRTC bridge for China/Iran/GFW, Custom SOCKS5 chaining), `Alt+T` Local AI Page Translation, MV3 extensions, 1-click Chrome/Zen importer, Camoufox stealth, WebMCP, Sentinel Download Shield, and Game-Sync (`winget install DelgadoLogic.AeonBrowser`). |
+
+---
+
+## Public Verification, WinGet, MCP Registry & Issue Tracker
+
+Core desktop application engines are maintained in private proprietary repositories by Delgado Creative Enterprises LLC. All public verification artifacts, schemas, and community workflows are published in [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite):
+
+- **Pinned Ed25519 Root Public Key**: [`05fa079d2d35e2682ec7d7cd1f07b4cf344f12a568cb438e27ee6d56f7eeddae`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/keys/delgadologic_root_v1.pub.pem) ([live PEM endpoint](https://api.delgadologic.tech/v1/keys/delgadologic_root_v1.pub.pem))
+- **Verified SHA-256 Checksums & WinGet `1.12.0` Manifests**: [`DelgadoLogic/delgadologic-suite/tree/main/winget`](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget) & [`downloads-manifest.json`](https://delgadologic.tech/downloads-manifest.json)
+- **55-Tool Unified MCP Registry Schema**: [`DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json)
+- **Public Bug Reports & Feature Requests**: [`DelgadoLogic/delgadologic-suite/issues`](https://github.com/DelgadoLogic/delgadologic-suite/issues)
 
 ---
 
 ## Shared Security & Privacy Architecture
 
-- **Dual-Algorithm Cryptographic Licensing (`OmniLicense`)**: Offline **Ed25519** + **RSA-2048** signature validation bound to a 4-component WMI `HWID` (never linked to telemetry `installId`), with fail-closed validation and a **60-day no-questions-asked money-back guarantee** on all paid purchases.
-- **Ed25519 Signed Software Updates**: Every update manifest is verified against pinned Ed25519 keys and SHA-256 binary digests before staging or execution.
-- **Transparent Telemetry Policy (`OmniPulse`)**:
-  - **LogicFlow Free & Pro/Team (default) & OmniHub**: Telemetry disabled by default (`ConsentLevel.None`).
-  - **LogicFlow Community (`$0`)**: Mandatory **pseudonymous** `Standard` diagnostic telemetry keyed to a rotatable 128-bit random `installId` (never derived from hardware serials; zero IP persistence on disk; dual-layer PII scrubbing; 90-day raw retention; self-service erasure via `POST /v1/telemetry/delete`).
-  - **Aeon Browser**: Zero Google background pings or ad tracking; opt-in zero-IP crash diagnostics (`ConsentLevel.None` by default).
+- **Dual-Algorithm Cryptographic Licensing (`OmniLicense`)**: Offline **Ed25519** + **RSA-2048** signature validation bound to a 4-component WMI `HWID` (never linked to telemetry `installId`), backed by a **60-day money-back guarantee** on all paid purchases.
+- **Ed25519 Signed Software Updates**: Canonical sorted-JSON update manifests verified against DelgadoLogic's pinned Ed25519 root key and streaming SHA-256 binary digests prior to execution.
+- **Default-Off Telemetry Policy (`OmniPulse`)**:
+  - **OmniHub, LogicFlow Free, LogicFlow Pro/Team & Aeon Browser**: Telemetry disabled by default (`ConsentLevel.None` — 0 bytes sent; respects Group Policy `TelemetryDisabled=1`; zero Google background pings).
+  - **LogicFlow Community (`$0` Voluntary Contributor Tier)**: Strictly voluntary opt-in pseudonymous `Standard` diagnostics keyed to a rotatable 128-bit `installId` (0 IP persistence on disk, 90-day TTL, self-service erasure via `POST /v1/telemetry/delete`). Turning telemetry off reverts cleanly to `Free ($0)` with all 8 personal modules remaining unlocked.
 
 ---
 
-## Support & Legal
+## Corporate, Support & Legal
 
-- **Website**: [delgadologic.tech](https://delgadologic.tech)
-- **Aeon Browser**: [browseaeon.com](https://browseaeon.com)
+- **Entity**: Delgado Creative Enterprises LLC d/b/a DelgadoLogic (District of Columbia LLC)
+- **Postal Address**: `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA`
+- **Websites**: [delgadologic.tech](https://delgadologic.tech) · [docs.delgadologic.tech](https://docs.delgadologic.tech) · [browseaeon.com](https://browseaeon.com)
 - **Support**: `support@delgadologic.tech` (Monday–Friday, 9:00 AM – 5:00 PM EST)
-- **Security Disclosures**: `security@delgadologic.tech` (see [SECURITY.md](../SECURITY.md))
-- **Minimum User Age**: 16+
+- **Security Disclosures**: `security@delgadologic.tech` (see [`SECURITY.md`](../SECURITY.md) & [`/.well-known/security.txt`](https://delgadologic.tech/.well-known/security.txt))
+- **Minimum User & Licensee Age**: **18+** (or the legal age of majority in your jurisdiction, whichever is higher)
 
 ---
 
