@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://delgadologic.tech">
+    <img src="https://delgadologic.tech/assets/img/delgadologic_shield_clean.png" alt="DelgadoLogic 3D Obsidian Shield" width="108" height="108" />
+  </a>
+</p>
+
 # DelgadoLogic
 
 **Delgado Creative Enterprises LLC d/b/a DelgadoLogic** — Generous-first Windows 10/11 software, privacy-hardened AI browsing, and local MCP infrastructure engineered in Washington, D.C.
@@ -9,13 +15,13 @@
 
 ---
 
-## Flagship Product Ecosystem (`Windows 10 1607+ & Windows 11 x64`)
+## Flagship Product Ecosystem (`Windows 10 1607+ & Windows 11 · x64 & ARM64`)
 
 | Product | Current Release | Edition & Pricing | Architecture & Highlights |
 | :--- | :--- | :--- | :--- |
-| [**OmniHub**](https://delgadologic.tech/omnihub) | `v1.0.0` | **`$0.00` Forever** | Unified **.NET 10.0 LTS** WPF command center: `Alt+Space` universal file/app/CLI/tab/`@ai` launcher, shared GGUF AI model vault (`CreateHardLinkW` NTFS deduplication), 1-click **55-tool Unified Local MCP Hub** (`odr.exe` & `server.json`), HyperStore `.lfc` snapshots, and Ed25519 + SHA-256 updates (`winget install DelgadoLogic.OmniHub`). |
-| [**LogicFlow**](https://delgadologic.tech/logicflow) | `v1.0.0` | **Free (`$0` Personal)** · Community (`$0` Opt-In) · Pro Launching in 2027 (`$19.99` / `$14.99` Promo) | Self-contained **.NET 10.0 LTS** system suite & `lf.exe` CLI (10 groups, 58 subcommands): Free unlocks all 8 interactive personal modules (Junk Cleaner, Guardian `/boost`, Sentinel 16-rule Defender & Recall/Click-to-Do Hardener, Registry Surgeon + `.reg` rollback, WOF Game Vault, HyperStore `FastCDC` + `BLAKE3` + `Zstd` `.lfc`, and unlimited local Gemma 4 E2B AI). Pro adds commercial rights, 24/7 `LogicFlowAgent`, and Lazarus raw sector/MFT carving (`winget install DelgadoLogic.LogicFlow`). |
-| [**Aeon Browser**](https://browseaeon.com) | `v0.23.0` *(Developer Preview)* | **Free (`$0` Forever, Unlimited Local AI)** · Pro Launching in 2027 (`$2.99/mo` or `$24.99/yr`) | Native **Win32/DWM C++ & Rust** Obsidian browser: **128,000+** C++ NativeAdBlock & non-blocking CNAME rules, Rust AeonCE v2.0 Smart SOCKS5 (ByeDPI TLS SNI splitter, embedded Arti Tor + `.onion` v3, bundled `snowflake-client` WebRTC bridge for China/Iran/GFW, Custom SOCKS5 chaining), `Alt+T` Local AI Page Translation, MV3 extensions, 1-click Chrome/Zen importer, Camoufox stealth, WebMCP, Sentinel Download Shield, and Game-Sync (`winget install DelgadoLogic.AeonBrowser`). |
+| <img src="https://delgadologic.tech/assets/img/omnihub_icon.png" width="22" align="absmiddle" alt="" /> [**OmniHub**](https://delgadologic.tech/omnihub) | `v1.0.0` | **`$0.00` Forever** | Unified **.NET 10.0 LTS** WPF command center: `Alt+Space` universal file/app/CLI/tab/`@ai` launcher, shared GGUF AI model vault (`CreateHardLinkW` NTFS deduplication), 1-click **55-tool Unified Local MCP Hub** (`odr.exe` & `server.json`), HyperStore `.lfc` snapshots, and Ed25519 + SHA-256 updates (`winget install DelgadoLogic.OmniHub`). |
+| <img src="https://delgadologic.tech/assets/img/logicflow_icon.png" width="22" align="absmiddle" alt="" /> [**LogicFlow**](https://delgadologic.tech/logicflow) | `v1.0.0` | **Free (`$0` Personal)** · Community (`$0` Opt-In) · Pro Launching in 2027 (`$19.99` / `$14.99` Promo) | Self-contained **.NET 10.0 LTS** system suite & `lf.exe` CLI (10 groups, 58 subcommands): Free unlocks all 8 interactive personal modules (Junk Cleaner, Guardian `/boost`, Sentinel 16-rule Defender & Recall/Click-to-Do Hardener, Registry Surgeon + `.reg` rollback, WOF Game Vault, HyperStore `FastCDC` + `BLAKE3` + `Zstd` `.lfc`, and unlimited local Gemma 4 E2B AI). Pro adds commercial rights, 24/7 `LogicFlowAgent`, and Lazarus raw sector/MFT carving (`winget install DelgadoLogic.LogicFlow`). |
+| <img src="https://delgadologic.tech/assets/img/aeon_icon.png" width="22" align="absmiddle" alt="" /> [**Aeon Browser**](https://browseaeon.com) | `v0.23.0` *(Developer Preview)* | **Free (`$0` Forever, Unlimited Local AI)** · Pro Launching in 2027 (`$2.99/mo` or `$24.99/yr`) | Native **Win32/DWM C++ & Rust** Obsidian browser: **128,000+** C++ NativeAdBlock & non-blocking CNAME rules, Rust AeonCE v2.0 Smart SOCKS5 (ByeDPI TLS SNI splitter, embedded Arti Tor + `.onion` v3, bundled `snowflake-client` WebRTC bridge for China/Iran/GFW, Custom SOCKS5 chaining), `Alt+T` Local AI Page Translation, MV3 extensions, 1-click Chrome/Zen importer, Camoufox stealth, WebMCP, Sentinel Download Shield, and Game-Sync (`winget install DelgadoLogic.AeonBrowser`). |
 
 ---
 
@@ -23,7 +29,7 @@
 
 Core desktop application engines are maintained in private proprietary repositories by Delgado Creative Enterprises LLC. All public verification artifacts, schemas, and community workflows are published in [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite):
 
-- **Pinned Ed25519 Root Public Key**: [`05fa079d2d35e2682ec7d7cd1f07b4cf344f12a568cb438e27ee6d56f7eeddae`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/keys/delgadologic_root_v1.pub.pem) ([live PEM endpoint](https://api.delgadologic.tech/v1/keys/delgadologic_root_v1.pub.pem))
+- **Pinned Ed25519 Root Public Key**: [`b10b3b89c78d09495927fffa30549180e05986bbb067d1647868ee98edaa0d7c`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/keys/delgadologic_root_v1.pub.pem) ([live PEM endpoint](https://api.delgadologic.tech/v1/keys/delgadologic_root_v1.pub.pem))
 - **Verified SHA-256 Checksums & WinGet `1.12.0` Manifests**: [`DelgadoLogic/delgadologic-suite/tree/main/winget`](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget) & [`downloads-manifest.json`](https://delgadologic.tech/downloads-manifest.json)
 - **55-Tool Unified MCP Registry Schema**: [`DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json)
 - **Public Bug Reports & Feature Requests**: [`DelgadoLogic/delgadologic-suite/issues`](https://github.com/DelgadoLogic/delgadologic-suite/issues)
