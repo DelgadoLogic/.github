@@ -1,23 +1,23 @@
 # DelgadoLogic Community Health & Governance (`.github`)
 
-This repository holds the organization-wide profile, community standards, security disclosure policy, support channels, and default issue/pull-request templates for **DelgadoLogic** (`Delgado Creative Enterprises LLC d/b/a DelgadoLogic`, `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA`).
+This repository holds the organization-wide profile, community standards, security disclosure policy, support channels, and default issue/pull-request templates for **DelgadoLogic** (`Delgado Creative Enterprises LLC d/b/a DelgadoLogic`, `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA` · Governing Law: District of Columbia).
 
-For official installer SHA-256 checksums, pinned Ed25519 verification keys, WinGet `1.12.0` package manifests, the 55-tool Unified MCP Registry `server.json`, and the public issue tracker, visit [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
+For official `win-x64` and `win-arm64` installer SHA-256 checksums, pinned Ed25519 verification keys (`sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`), WinGet `1.12.0` package manifests (`OmniHub v1.1.0`, `LogicFlow v1.1.0`, `Aeon Browser v0.25.0`), the 57-tool Unified MCP Registry `server.json` (`v0.25.0`), and the public issue tracker, visit [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
 
 ## Contents
 
 - [`profile/README.md`](profile/README.md) — Organization overview displayed on [github.com/DelgadoLogic](https://github.com/DelgadoLogic)
 - [`SECURITY.md`](SECURITY.md) — Coordinated Vulnerability Disclosure policy and PSIRT contact (`security@delgadologic.tech`)
-- [`SUPPORT.md`](SUPPORT.md) — Support hours, response SLAs, and product documentation links
+- [`SUPPORT.md`](SUPPORT.md) — Support hours, response SLAs, interactive sandboxes, and documentation links
 - [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — Contributor Covenant Code of Conduct
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — Contribution workflow, SSH-signed commits, and verification requirements
 - [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) — Default pull request checklist
 - [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/) — Structured bug report and feature request forms
 
-## Contact & Eligibility
+## Contact, Portals & Eligibility
 
-- **General & Product Support**: `support@delgadologic.tech`
+- **General & Product Support**: `support@delgadologic.tech` · `contact@delgadologic.tech`
 - **Security (CVD)**: `security@delgadologic.tech`
 - **Privacy**: `privacy@delgadologic.tech`
-- **Website**: [https://delgadologic.tech](https://delgadologic.tech) · **Docs**: [https://docs.delgadologic.tech](https://docs.delgadologic.tech)
-- **Minimum User Age**: **18+** (or legal age of majority in your jurisdiction)
+- **Websites**: [https://delgadologic.tech](https://delgadologic.tech) (`EN`/`ES`) · **Sandboxes**: [https://delgadologic.tech/sandbox](https://delgadologic.tech/sandbox) · **Docs**: [https://docs.delgadologic.tech](https://docs.delgadologic.tech) · **Binary Verifier**: [https://audit.delgadologic.tech](https://audit.delgadologic.tech)
+- **Minimum User & Licensee Age**: **18+** (or legal age of majority in your jurisdiction, whichever is higher)

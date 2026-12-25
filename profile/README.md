@@ -6,55 +6,57 @@
 
 # DelgadoLogic
 
-**Delgado Creative Enterprises LLC d/b/a DelgadoLogic** — Generous-first Windows 10/11 software, privacy-hardened AI browsing, and local MCP infrastructure engineered in Washington, D.C.
+**Delgado Creative Enterprises LLC d/b/a DelgadoLogic** — Generous-first Windows 10/11 (`x64` & `ARM64`) software, privacy-hardened AI browsing, and local MCP infrastructure engineered in Washington, D.C. (Available in **English & Español**).
 
-[![Website](https://img.shields.io/badge/Website-delgadologic.tech-00c8ff?style=flat-square)](https://delgadologic.tech)
-[![Developer Docs](https://img.shields.io/badge/Docs-docs.delgadologic.tech-a855f7?style=flat-square)](https://docs.delgadologic.tech)
+[![Website](https://img.shields.io/badge/Website_(EN%2FES)-delgadologic.tech-00c8ff?style=flat-square)](https://delgadologic.tech)
+[![Interactive Sandboxes](https://img.shields.io/badge/Live_Sandboxes-delgadologic.tech%2Fsandbox-f59e0b?style=flat-square)](https://delgadologic.tech/sandbox)
+[![Developer Docs](https://img.shields.io/badge/15_Engineering_Guides-docs.delgadologic.tech-a855f7?style=flat-square)](https://docs.delgadologic.tech)
+[![Zero-Upload Verifier](https://img.shields.io/badge/WebCrypto_Ed25519_Verifier-audit.delgadologic.tech-00e676?style=flat-square)](https://audit.delgadologic.tech)
 [![Aeon Browser](https://img.shields.io/badge/Aeon_Browser-browseaeon.com-7c3aed?style=flat-square)](https://browseaeon.com)
-[![Public Suite & Checksums](https://img.shields.io/badge/Releases_%26_Checksums-DelgadoLogic%2Fdelgadologic--suite-00e676?style=flat-square)](https://github.com/DelgadoLogic/delgadologic-suite)
+[![Public Suite & Checksums](https://img.shields.io/badge/Releases_%26_Checksums-DelgadoLogic%2Fdelgadologic--suite-10b981?style=flat-square)](https://github.com/DelgadoLogic/delgadologic-suite)
 
 ---
 
-## Flagship Product Ecosystem (`Windows 10 1607+ & Windows 11 · x64 & ARM64`)
+## Flagship Product Ecosystem (`Windows 10 1607+ & Windows 11 · Native x64 & ARM64`)
 
 | Product | Current Release | Edition & Pricing | Architecture & Highlights |
 | :--- | :--- | :--- | :--- |
-| <img src="https://delgadologic.tech/assets/img/omnihub_icon.png" width="22" align="absmiddle" alt="" /> [**OmniHub**](https://delgadologic.tech/omnihub) | `v1.0.0` | **`$0.00` Forever** | Unified **.NET 10.0 LTS** WPF command center: `Alt+Space` universal file/app/CLI/tab/`@ai` launcher, shared GGUF AI model vault (`CreateHardLinkW` NTFS deduplication), 1-click **55-tool Unified Local MCP Hub** (`odr.exe` & `server.json`), HyperStore `.lfc` snapshots, and Ed25519 + SHA-256 updates (`winget install DelgadoLogic.OmniHub`). |
-| <img src="https://delgadologic.tech/assets/img/logicflow_icon.png" width="22" align="absmiddle" alt="" /> [**LogicFlow**](https://delgadologic.tech/logicflow) | `v1.0.0` | **Free (`$0` Personal)** · Community (`$0` Opt-In) · Pro Launching in 2027 (`$19.99` / `$14.99` Promo) | Self-contained **.NET 10.0 LTS** system suite & `lf.exe` CLI (10 groups, 58 subcommands): Free unlocks all 8 interactive personal modules (Junk Cleaner, Guardian `/boost`, Sentinel 16-rule Defender & Recall/Click-to-Do Hardener, Registry Surgeon + `.reg` rollback, WOF Game Vault, HyperStore `FastCDC` + `BLAKE3` + `Zstd` `.lfc`, and unlimited local Gemma 4 E2B AI). Pro adds commercial rights, 24/7 `LogicFlowAgent`, and Lazarus raw sector/MFT carving (`winget install DelgadoLogic.LogicFlow`). |
-| <img src="https://delgadologic.tech/assets/img/aeon_icon.png" width="22" align="absmiddle" alt="" /> [**Aeon Browser**](https://browseaeon.com) | `v0.23.0` *(Developer Preview)* | **Free (`$0` Forever, Unlimited Local AI)** · Pro Launching in 2027 (`$2.99/mo` or `$24.99/yr`) | Native **Win32/DWM C++ & Rust** Obsidian browser: **128,000+** C++ NativeAdBlock & non-blocking CNAME rules, Rust AeonCE v2.0 Smart SOCKS5 (ByeDPI TLS SNI splitter, embedded Arti Tor + `.onion` v3, bundled `snowflake-client` WebRTC bridge for China/Iran/GFW, Custom SOCKS5 chaining), `Alt+T` Local AI Page Translation, MV3 extensions, 1-click Chrome/Zen importer, Camoufox stealth, WebMCP, Sentinel Download Shield, and Game-Sync (`winget install DelgadoLogic.AeonBrowser`). |
+| <img src="https://delgadologic.tech/assets/img/omnihub_icon.png" width="22" align="absmiddle" alt="" /> [**OmniHub**](https://delgadologic.tech/omnihub) | `v1.1.0` (`x64` + `ARM64`) | **`$0.00` Forever** | Unified **.NET 10.0 LTS** WPF control plane: Global **`Ctrl+Alt+Space` Quick-Launcher HUD** + `Alt+Space` command bar, **zero-UAC `HKCU\Software\Classes` Explorer context-menu verbs**, 64 KiB named-pipe orchestration, shared GGUF AI model vault (`CreateHardLinkW` NTFS deduplication + `OmniBroker` `:38145`), and 1-click **57-tool Unified Local MCP Hub** (`winget install DelgadoLogic.OmniHub`). |
+| <img src="https://delgadologic.tech/assets/img/logicflow_icon.png" width="22" align="absmiddle" alt="" /> [**LogicFlow**](https://delgadologic.tech/logicflow) | `v1.1.0` (`x64` + `ARM64`) | **Free (`$0` Forever)** · **Pro 3-PC (`$14.99` Launch / `$24.99` Reg, `+$9.99` 5-PC)** · **Business 10-Pack (`$79` Launch / `$99` Reg)** · **Technician USB (`$149/yr`)** | Self-contained **.NET 10.0 LTS** system suite & `lf.exe --json` CLI: Free unlocks all interactive personal maintenance (Junk Cleaner, `/boost`, Win11 25H2 Recall/Click-to-Do & Defender ASR Hardener, Registry Surgeon + `.reg` rollback, DirectStorage-safe WOF `XPRESS16K` Game Vault, and **HyperStore `.lfc` Visual Archive Browser, Diff & Single-File Extractor**). Pro adds 24/7 `LogicFlowAgent` + `Lazarus` raw sector/MFT carving; **`LF-TECH` (`$149/yr`)** adds 72h ephemeral non-HWID-consuming roaming USB tokens, single-PC client certificates, and **Multi-PC Fleet Executive HTML Reports** (`winget install DelgadoLogic.LogicFlow`). |
+| <img src="https://delgadologic.tech/assets/img/aeon_icon.png" width="22" align="absmiddle" alt="" /> [**Aeon Browser**](https://browseaeon.com) | `v0.25.0` (`x64` + `ARM64`) | **Free (`$0` Forever, Unlimited Local AI)** · **Aeon Pro Waitlist (`$4.99/mo` or `$39.99/yr` · 5 Devices · Launching in 2027)** | Native **C++20 Win32/DWM & Rust** Obsidian browser (now native **`x64` + `ARM64` `0xAA64`**!): **`Ctrl+Shift+S` Side-by-Side Split-View Dual Panes**, **Color-Coded Workspace Tab Groups** (`Work`, `Research`, `Sovereign`, custom), `Ctrl+Shift+V` Vertical Tabs, `Alt+R` Closed-Shadow-DOM Reader Mode + 0-cloud Local AI TL;DR, **128,500+** C++ Shields & CNAME rules, Rust AeonCE v2.0 Smart SOCKS5 (ByeDPI TLS SNI splitter, Arti Tor + `.onion` v3, native `x64`/`ARM64` `snowflake-client v2.15.5` WebRTC bridge), Sentinel Deep Audit, Game-Sync, and **`@delgadologic/aeon-mcp v0.25.0`** 4-layer Prompt-Injection Firewall (`winget install DelgadoLogic.AeonBrowser`). |
 
 ---
 
-## Public Verification, WinGet, MCP Registry & Issue Tracker
+## Try in Browser, Zero-Upload Cryptographic Verification & MCP Registry
 
-Core desktop application engines are maintained in private proprietary repositories by Delgado Creative Enterprises LLC. All public verification artifacts, schemas, and community workflows are published in [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite):
+Core desktop application engines are maintained in private proprietary repositories by Delgado Creative Enterprises LLC. All public verification artifacts, schemas, interactive browser sandboxes, and community workflows are published openly:
 
-- **Pinned Ed25519 Root Public Key**: [`b10b3b89c78d09495927fffa30549180e05986bbb067d1647868ee98edaa0d7c`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/keys/delgadologic_root_v1.pub.pem) ([live PEM endpoint](https://api.delgadologic.tech/v1/keys/delgadologic_root_v1.pub.pem))
-- **Verified SHA-256 Checksums & WinGet `1.12.0` Manifests**: [`DelgadoLogic/delgadologic-suite/tree/main/winget`](https://github.com/DelgadoLogic/delgadologic-suite/tree/main/winget) & [`downloads-manifest.json`](https://delgadologic.tech/downloads-manifest.json)
-- **55-Tool Unified MCP Registry Schema**: [`DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/mcp/server.json)
-- **Public Bug Reports & Feature Requests**: [`DelgadoLogic/delgadologic-suite/issues`](https://github.com/DelgadoLogic/delgadologic-suite/issues)
+- **Interactive "Try in Browser" Sandboxes (`EN` / `ES`)**: [`https://delgadologic.tech/sandbox`](https://delgadologic.tech/sandbox) — Test the live 4-Layer WebMCP Prompt-Injection Firewall Playground, preview/export `LF-TECH` Single-PC & 12-PC Fleet HTML Certificates, and run the `Ctrl+Alt+Space` + `HyperStore` FastCDC Dedup Simulator directly in your browser.
+- **Zero-Upload WebCrypto Binary & Ed25519 Verifier**: [`https://audit.delgadologic.tech`](https://audit.delgadologic.tech) — Drag-and-drop any `.exe`, `.msix`, or `stable.json` in browser RAM (`0` network upload) to verify SHA-256 digests and RFC 8032 Ed25519 signatures against our pinned Root Key `sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=` ([`b10b3b89c78d09495927fffa30549180e05986bbb067d1647868ee98edaa0d7c`](https://github.com/DelgadoLogic/delgadologic-suite/blob/main/keys/delgadologic_root_v1.pub.pem)).
+- **15 Full-Length Engineering & Comparison Guides**: [`https://docs.delgadologic.tech`](https://docs.delgadologic.tech)
+- **WinGet `1.12.0` (`x64` + `ARM64`) & 57-Tool MCP Registry (`v0.25.0`)**: [`DelgadoLogic/delgadologic-suite`](https://github.com/DelgadoLogic/delgadologic-suite)
 
 ---
 
 ## Shared Security & Privacy Architecture
 
-- **Dual-Algorithm Cryptographic Licensing (`OmniLicense`)**: Offline **Ed25519** + **RSA-2048** signature validation bound to a 4-component WMI `HWID` (never linked to telemetry `installId`), backed by a **60-day money-back guarantee** on all paid purchases.
-- **Ed25519 Signed Software Updates**: Canonical sorted-JSON update manifests verified against DelgadoLogic's pinned Ed25519 root key and streaming SHA-256 binary digests prior to execution.
+- **Cryptographic Licensing (`OmniLicense`)**: Offline **Ed25519** + **RSA-2048** signature validation (with 72-hour ephemeral non-HWID-locking USB tokens for `LF-TECH` repair shops), backed by a **60-day money-back guarantee** on all paid purchases.
+- **Ed25519 Signed Software Updates**: Canonical sorted-ASCII JSON update manifests verified against DelgadoLogic's pinned Ed25519 root key (`sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`) and streaming SHA-256 binary digests + `WinVerifyTrust` Authenticode prior to execution.
 - **Default-Off Telemetry Policy (`OmniPulse`)**:
-  - **OmniHub, LogicFlow Free, LogicFlow Pro/Team & Aeon Browser**: Telemetry disabled by default (`ConsentLevel.None` — 0 bytes sent; respects Group Policy `TelemetryDisabled=1`; zero Google background pings).
-  - **LogicFlow Community (`$0` Voluntary Contributor Tier)**: Strictly voluntary opt-in pseudonymous `Standard` diagnostics keyed to a rotatable 128-bit `installId` (0 IP persistence on disk, 90-day TTL, self-service erasure via `POST /v1/telemetry/delete`). Turning telemetry off reverts cleanly to `Free ($0)` with all 8 personal modules remaining unlocked.
+  - **OmniHub, LogicFlow Free/Pro/Business/Technician & Aeon Browser**: Telemetry disabled by default (`ConsentLevel.None` — 0 bytes sent; respects enterprise Group Policy `HKLM\SOFTWARE\Policies\DelgadoLogic\LogicFlow\TelemetryDisabled=1`; zero Google background pings).
+  - **LogicFlow Community (`$0` Voluntary Contributor Tier)**: Strictly voluntary opt-in pseudonymous `Standard` diagnostics keyed to a rotatable 128-bit `installId` (0 IP persistence on disk, 90-day TTL, self-service erasure via `POST /v1/telemetry/delete`).
 
 ---
 
 ## Corporate, Support & Legal
 
-- **Entity**: Delgado Creative Enterprises LLC d/b/a DelgadoLogic (District of Columbia LLC)
+- **Entity**: Delgado Creative Enterprises LLC d/b/a DelgadoLogic (District of Columbia LLC · Governing Law: District of Columbia)
 - **Postal Address**: `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA`
-- **Websites**: [delgadologic.tech](https://delgadologic.tech) · [docs.delgadologic.tech](https://docs.delgadologic.tech) · [browseaeon.com](https://browseaeon.com)
-- **Support**: `support@delgadologic.tech` (Monday–Friday, 9:00 AM – 5:00 PM EST)
+- **Websites**: [delgadologic.tech](https://delgadologic.tech) (`EN`/`ES`) · [delgadologic.tech/sandbox](https://delgadologic.tech/sandbox) · [docs.delgadologic.tech](https://docs.delgadologic.tech) · [audit.delgadologic.tech](https://audit.delgadologic.tech) · [browseaeon.com](https://browseaeon.com)
+- **Support**: `support@delgadologic.tech` · `contact@delgadologic.tech` (Monday–Friday, 9:00 AM – 5:00 PM EST)
 - **Security Disclosures**: `security@delgadologic.tech` (see [`SECURITY.md`](../SECURITY.md) & [`/.well-known/security.txt`](https://delgadologic.tech/.well-known/security.txt))
 - **Minimum User & Licensee Age**: **18+** (or the legal age of majority in your jurisdiction, whichever is higher)
 
 ---
 
-*© 2026 Delgado Creative Enterprises LLC d/b/a DelgadoLogic · All Rights Reserved*
+*© 2026–2027 Delgado Creative Enterprises LLC d/b/a DelgadoLogic · 6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA · Governing Law: District of Columbia · Minimum User Age: 18+*
