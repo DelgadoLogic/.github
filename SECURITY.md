@@ -6,9 +6,9 @@ DelgadoLogic (`Delgado Creative Enterprises LLC d/b/a DelgadoLogic`, `6218 Georg
 
 | Product | Supported Versions | Architectures & OS | Security Updates |
 | :--- | :--- | :--- | :--- |
-| **OmniHub** | `v1.1.x` (`v1.0.x` supported) | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
-| **LogicFlow** | `v1.1.x` (`v1.0.x` supported) | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
-| **Aeon Browser & `aeon-mcp`** | `v0.25.x` Developer Preview | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
+| **OmniHub** | `v1.2.x` (`v1.1.x` & `v1.0.x` supported) | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
+| **LogicFlow** | `v1.2.x` (`v1.1.x` & `v1.0.x` supported) | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
+| **Aeon Browser & `aeon-mcp`** | `v0.26.x` Developer Preview | `win-x64` & `win-arm64` · Windows 10 (1607+) / Windows 11 | Active |
 
 ### Zero-Upload Cryptographic Release Verification
 Before executing any downloaded binary, users and auditors can independently verify its streaming SHA-256 digest and RFC 8032 Ed25519 manifest signature (`sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`) completely in browser RAM (`0` network upload) at [`https://audit.delgadologic.tech`](https://audit.delgadologic.tech).
@@ -26,7 +26,7 @@ Please report security issues privately using one of the following channels:
 
 - Affected product, component, architecture (`x64`/`arm64`), and version or installer SHA-256
 - Reproduction steps, proof-of-concept, or crash dump (scrubbed of personal credentials)
-- Impact assessment (e.g., privilege escalation, RCE, signature bypass, named-pipe ACL/shell verb bypass, WebMCP `prompt-guard` or Split-View isolation escape)
+- Impact assessment (e.g., privilege escalation, RCE, signature bypass, named-pipe ACL/shell verb bypass, dry-run/archive reparse escape, or WebMCP `prompt-guard` / `url-guard` / Split-View isolation escape)
 
 ### Response SLA & Safe Harbor
 

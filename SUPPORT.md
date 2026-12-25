@@ -1,12 +1,14 @@
 # Support
 
-Thank you for using **DelgadoLogic** software (**OmniHub `v1.1.0`**, **LogicFlow `v1.1.0`**, and **Aeon Browser `v0.25.0`** on Windows 10/11 `x64` & `ARM64`).
+Thank you for using **DelgadoLogic** software (**OmniHub `v1.2.0`**, **LogicFlow `v1.2.0`**, and **Aeon Browser `v0.26.0`** on Windows 10/11 `x64` & `ARM64`).
 
-## Documentation, Sandboxes, Binary Verifier & Issue Tracker
+## Documentation, Sandboxes, Changelog, Binary Verifier & Issue Tracker
 
 - **Corporate & Product Hub (`EN` / `ES`)**: [https://delgadologic.tech](https://delgadologic.tech)
+- **Signed Release Changelog & Atom Feed**: [https://delgadologic.tech/changelog](https://delgadologic.tech/changelog) · [https://delgadologic.tech/feed.xml](https://delgadologic.tech/feed.xml)
 - **Interactive "Try in Browser" Sandboxes**: [https://delgadologic.tech/sandbox](https://delgadologic.tech/sandbox)
-- **15 Engineering & Comparison Guides**: [https://docs.delgadologic.tech](https://docs.delgadologic.tech)
+- **MSP / Repair-Shop ROI Calculator**: [https://delgadologic.tech/technician](https://delgadologic.tech/technician)
+- **18 Engineering & Comparison Guides**: [https://docs.delgadologic.tech](https://docs.delgadologic.tech)
 - **Zero-Upload WebCrypto Binary & Ed25519 Verifier**: [https://audit.delgadologic.tech](https://audit.delgadologic.tech)
 - **Aeon Browser Portal (`EN` / `ES`)**: [https://browseaeon.com](https://browseaeon.com)
 - **Public Releases, SHA-256 Checksums & Issue Tracker**: [DelgadoLogic/delgadologic-suite](https://github.com/DelgadoLogic/delgadologic-suite/issues)
