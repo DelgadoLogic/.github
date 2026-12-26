@@ -2,7 +2,7 @@
 
 This repository holds the organization-wide profile, community standards, security disclosure policy, support channels, and default issue/pull-request templates for **DelgadoLogic** (`Delgado Creative Enterprises LLC d/b/a DelgadoLogic`, `6218 Georgia Avenue NW, Ste 1 - 698, Washington, DC 20011-5125, USA` · Governing Law: District of Columbia).
 
-For official `win-x64` and `win-arm64` installer SHA-256 checksums, pinned Ed25519 verification keys (`sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`), WinGet `1.12.0` package manifests (`OmniHub v1.3.0`, `LogicFlow v1.3.0`, `Aeon Browser v0.27.0`), the 62-tool Unified MCP Registry `server.json` (`v0.27.0`), and the public issue tracker, visit [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
+For official `win-x64` and `win-arm64` installer SHA-256 checksums, pinned Ed25519 verification keys (`sQs7iceNCUlZJ//6MFSRgOBZhruwZ9FkeGjumO2qDXw=`), WinGet `1.12.0` package manifests (`OmniHub v1.4.0`, `LogicFlow v1.4.0`, `Aeon Browser v0.28.0`), the 64-tool Unified MCP Registry `server.json` (`v0.28.0`), and the public issue tracker, visit [**`DelgadoLogic/delgadologic-suite`**](https://github.com/DelgadoLogic/delgadologic-suite).
 
 ## Contents
 
