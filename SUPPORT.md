@@ -1,6 +1,6 @@
 # Support
 
-Thank you for using **DelgadoLogic** software (**OmniHub `v1.2.0`**, **LogicFlow `v1.2.0`**, and **Aeon Browser `v0.26.0`** on Windows 10/11 `x64` & `ARM64`).
+Thank you for using **DelgadoLogic** software (**OmniHub `v1.3.0`**, **LogicFlow `v1.3.0`**, and **Aeon Browser `v0.27.0`** on Windows 10/11 `x64` & `ARM64`).
 
 ## Documentation, Sandboxes, Changelog, Binary Verifier & Issue Tracker
 

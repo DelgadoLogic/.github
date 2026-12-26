@@ -15,9 +15,9 @@ Thank you for your interest in contributing to **DelgadoLogic** public manifests
 
 - **WinGet Manifests (`1.12.0`)**:
   ```powershell
-  winget validate --manifest winget/manifests/d/DelgadoLogic/OmniHub/1.2.0 --disable-interactivity
-  winget validate --manifest winget/manifests/d/DelgadoLogic/LogicFlow/1.2.0 --disable-interactivity
-  winget validate --manifest winget/manifests/d/DelgadoLogic/AeonBrowser/0.26.0 --disable-interactivity
+  winget validate --manifest winget/manifests/d/DelgadoLogic/OmniHub/1.3.0 --disable-interactivity
+  winget validate --manifest winget/manifests/d/DelgadoLogic/LogicFlow/1.3.0 --disable-interactivity
+  winget validate --manifest winget/manifests/d/DelgadoLogic/AeonBrowser/0.27.0 --disable-interactivity
   ```
 - **Internal Engineering Suites (.NET 10.0 LTS / C++20 / Rust `x64` + `aarch64`)**:
   ```powershell
